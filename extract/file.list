@@ -14,10 +14,6 @@ l4t-t194	drivers/lib/firmware/ga10b/NETB_img.bin					firmware/ga10b/
 l4t-t194	drivers/lib/firmware/ga10b/NETC_img.bin					firmware/ga10b/
 l4t-t194	drivers/lib/firmware/ga10b/NETD_img.bin					firmware/ga10b/
 l4t-t194	drivers/lib/firmware/ga10b/pmu_pkc_prod_sig.bin				firmware/ga10b/
-l4t-t194	drivers/lib/firmware/tegra23x/nvhost_nvdec050_desc_prod.bin		firmware/tegra23x/
-l4t-t194	drivers/lib/firmware/tegra23x/nvhost_nvenc080.fw			firmware/tegra23x/
-l4t-t194	drivers/lib/firmware/tegra23x/nvhost_nvjpg013.fw			firmware/tegra23x/
-l4t-t194	drivers/lib/firmware/nvhost_vic042.fw					firmware/
 
 # Bootloader
 l4t-t194	bootloader/adsp-fw.bin				bootloader/
@@ -63,10 +59,6 @@ l4t-t234	drivers/lib/firmware/nvidia/ga10b/pmu_pkc_prod_sig.bin					firmware/ga1
 l4t-t234	drivers/lib/firmware/nvidia/ga10b/safety-scheduler.data.encrypt.bin.prod		firmware/ga10b/
 l4t-t234	drivers/lib/firmware/nvidia/ga10b/safety-scheduler.manifest.encrypt.bin.out.bin.prod	firmware/ga10b/
 l4t-t234	drivers/lib/firmware/nvidia/ga10b/safety-scheduler.text.encrypt.bin.prod		firmware/ga10b/
-l4t-t234	drivers/lib/firmware/tegra23x/nvhost_nvdec050_desc_prod.bin				firmware/tegra23x/
-l4t-t234	drivers/lib/firmware/tegra23x/nvhost_nvenc080.fw					firmware/tegra23x/
-l4t-t234	drivers/lib/firmware/tegra23x/nvhost_nvjpg013.fw					firmware/tegra23x/
-l4t-t234	drivers/lib/firmware/nvhost_vic042.fw							firmware/
 
 # Bootloader
 l4t-t234	bootloader/adsp-fw.bin				bootloader/
@@ -113,10 +105,6 @@ l4t-t264	drivers/lib/firmware/nvidia/ga10b/pmu_pkc_prod_sig.bin					firmware/ga1
 l4t-t264	drivers/lib/firmware/nvidia/ga10b/safety-scheduler.data.encrypt.bin.prod		firmware/ga10b/
 l4t-t264	drivers/lib/firmware/nvidia/ga10b/safety-scheduler.manifest.encrypt.bin.out.bin.prod	firmware/ga10b/
 l4t-t264	drivers/lib/firmware/nvidia/ga10b/safety-scheduler.text.encrypt.bin.prod		firmware/ga10b/
-l4t-t264	drivers/lib/firmware/tegra23x/nvhost_nvdec050_desc_prod.bin				firmware/tegra23x/
-l4t-t264	drivers/lib/firmware/tegra23x/nvhost_nvenc080.fw					firmware/tegra23x/
-l4t-t264	drivers/lib/firmware/nvhost_nvjpg013.fw							firmware/
-l4t-t264	drivers/lib/firmware/nvhost_vic042.fw							firmware/
 
 # Bootloader
 l4t-t264	bootloader/adsp-fw.bin				bootloader/

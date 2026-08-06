@@ -15,6 +15,10 @@
 DOWNSTREAM_BRANCH    := r36
 T234_DOWNSTREAM_PATH := vendor/nvidia/t234/$(DOWNSTREAM_BRANCH)/firmware
 
+# Upstream firmware
+PRODUCT_PACKAGES += \
+    linux_firmware_nvidia-tegra234
+
 # GPU firmware
 PRODUCT_COPY_FILES += \
     $(T234_DOWNSTREAM_PATH)/ga10b/acr-gsp.data.encrypt.bin.prod:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/ga10b/acr-gsp.data.encrypt.bin.prod \
@@ -34,10 +38,3 @@ PRODUCT_COPY_FILES += \
     $(T234_DOWNSTREAM_PATH)/ga10b/safety-scheduler.data.encrypt.bin.prod:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/ga10b/safety-scheduler.data.encrypt.bin.prod \
     $(T234_DOWNSTREAM_PATH)/ga10b/safety-scheduler.manifest.encrypt.bin.out.bin.prod:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/ga10b/safety-scheduler.manifest.encrypt.bin.out.bin.prod \
     $(T234_DOWNSTREAM_PATH)/ga10b/safety-scheduler.text.encrypt.bin.prod:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/ga10b/safety-scheduler.text.encrypt.bin.prod
-
-# General firmware
-PRODUCT_COPY_FILES += \
-    $(T234_DOWNSTREAM_PATH)/tegra23x/nvhost_nvdec050_desc_prod.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tegra234/nvdec.bin \
-    $(T234_DOWNSTREAM_PATH)/tegra23x/nvhost_nvenc080.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/tegra234/nvenc.bin \
-    $(T234_DOWNSTREAM_PATH)/tegra23x/nvhost_nvjpg013.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/tegra234/nvjpg.bin \
-    $(T234_DOWNSTREAM_PATH)/nvhost_vic042.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/tegra234/vic.bin
