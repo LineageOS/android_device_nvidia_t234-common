@@ -37,7 +37,7 @@ PRODUCT_COPY_FILES += \
 
 # General firmware
 PRODUCT_COPY_FILES += \
-    $(T234_DOWNSTREAM_PATH)/tegra23x/nvhost_nvdec050_desc_prod.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tegra234/nvdec.bin \
-    $(T234_DOWNSTREAM_PATH)/tegra23x/nvhost_nvenc080.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/tegra234/nvenc.bin \
-    $(T234_DOWNSTREAM_PATH)/tegra23x/nvhost_nvjpg013.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/tegra234/nvjpg.bin \
-    $(T234_DOWNSTREAM_PATH)/nvhost_vic042.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/tegra234/vic.bin
+    $(T234_DOWNSTREAM_PATH)/tegra23x/nvhost_nvdec050_desc_prod.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra234/nvdec.bin \
+    $(T234_DOWNSTREAM_PATH)/tegra23x/nvhost_nvenc080.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra234/nvenc.bin \
+    $(T234_DOWNSTREAM_PATH)/tegra23x/nvhost_nvjpg013.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra234/nvjpg.bin \
+    $(T234_DOWNSTREAM_PATH)/nvhost_vic042.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra234/vic.bin
