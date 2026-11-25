@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-DOWNSTREAM_BRANCH    := r36
+DOWNSTREAM_BRANCH    := r39
 T234_DOWNSTREAM_PATH := vendor/nvidia/t234/$(DOWNSTREAM_BRANCH)/firmware
 
 # Upstream firmware
