@@ -1,4 +1,5 @@
 /dev/tegra-throughput	0666	system	system
+/dev/host1x-fence	0666    system  system
 /dev/nvmap      0666    system  system
 /dev/ov2710     0660    media   camera
 /dev/imx091     0660    media   camera
